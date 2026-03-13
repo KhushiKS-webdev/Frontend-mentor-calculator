@@ -1,0 +1,264 @@
+
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: hsl(221, 14%, 31%);
+    font-family: "League Spartan", sans-serif;
+    font-weight: 700;
+
+}
+body{
+    max-width: 1440px;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color:hsl(221, 26%, 31%); 
+    margin: 0 auto;
+    transition: 0.3s;
+
+}
+.Container{
+    max-width: 450px;
+    width: 100%;
+    margin: 0 auto;
+    
+}
+h3{
+    color:hsl(0, 100%, 100%) ;
+}
+body.theme2{
+    background-color: hsl(0, 0%, 90%);
+}
+body.theme2 button{
+    background-color: hsl(0, 5%, 81%);
+}
+
+body.theme3{
+    background-color:hsl(268, 75%, 9%) ;
+}
+body.theme3 button{
+    background-color: hsl(268, 47%, 21%);
+}
+.toggle{
+    display: flex;
+    justify-content: space-between;
+}
+.rightSide{
+    display: flex;
+    justify-content: flex-end;
+}
+.rightSide p{
+    color: hsl(0, 100%, 100%);
+
+}
+.toggle p{
+    margin: 0 5px;
+    color: hsl(0, 100%, 100%);
+    cursor: pointer;
+}
+body.theme2 .toggle h3{
+    color:hsl(60, 10%, 19%);
+}
+body.theme3 .toggle h3{
+    color:hsl(52, 100%, 62%) ;
+}
+body.theme2 .rightSide p{
+    color:hsl(60, 10%, 19%) ;
+}
+body.theme3 .rightSide p{
+    color:hsl(52, 100%, 62%) ;
+}
+.control{
+    display: flex;
+    justify-content: flex-end;
+}
+.control p{
+    color: hsl(0, 100%, 100%);
+    cursor: pointer;
+}
+.control .box{
+    width: 60px;
+    height: 15px;
+    border-radius: 30px;
+    background-color:hsl(223, 31%, 20%) ;
+    position: relative;
+    margin-left: 4px;
+}
+body.theme2 .control .box{
+    background-color:hsl(0, 5%, 81%) ;
+}
+body.theme3 .control .box{
+    background-color:hsl(268, 71%, 12%) ;
+}
+.control .circle{
+        width: 15px;
+        height: 15px;
+        border-radius: 30px;
+        transition: left 0.3s ease;
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        background-color:hsl(6, 63%, 50%) ;
+}
+body.theme2 .control .circle{
+    background-color:hsl(25, 98%, 40%) ;
+    left:22px;
+}
+body.theme3 .control .circle{
+    background-color: hsl(176, 100%, 44%);
+    left: 42px;
+}
+body.theme2 .control p{
+    color:hsl(60, 10%, 19%) ;
+}
+body.theme3 .control p{
+    color:hsl(52, 100%, 62%) ;
+}
+.inputBody{
+    width: 100%;
+}
+.display{
+    width: 100%;
+    height: 100px;
+    margin: 10px 0px;
+    padding: 20px;
+    text-align: right;
+    font-size: 32px;
+    border-radius:7px ;
+    border: none;
+    color: #fff;
+    outline: none;
+    background-color:hsl(224, 36%, 15%) ;
+}
+body.theme2 .display{
+    background-color:hsl(0, 0%, 93%) ;
+    color:hsl(60, 10%, 19%) ;
+}
+body.theme3 .display{
+    background-color:hsl(268, 71%, 12%) ;
+    color:hsl(52, 100%, 62%) ;
+}
+.button{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px;
+    
+    border-radius: 7px;
+    background-color:hsl(223, 31%, 20%) ;
+}
+.button button{
+    width: 22%;
+    height: 60px;
+    margin: 0;
+    border-radius: 8px;
+}
+button{
+    width: 90px;
+    padding: 14px;
+    border-radius: 8px;
+    border: 0;
+    outline: none;
+    cursor: pointer;
+    font-size: 25px;
+    margin: 10px;
+    box-shadow:0px 4px 0px  hsl(224, 28%, 35%) ;
+
+}
+body, button, .Container, .display{
+    transition: all 0.3s ease;
+}
+button:hover{
+    filter: brightness(1.5);
+    cursor: pointer;
+}
+button:active{
+    transform:translateY(4px);
+    box-shadow: none !important;
+}
+body.theme2 button{
+    background-color:hsl(0, 0%, 90%) ;
+    box-shadow:0 3px 0 0 hsl(35, 11%, 61%);
+    color:hsl(60, 10%, 19%) ;
+    
+}
+body.theme3 button{
+    background-color:hsl(268, 47%, 21%) ;
+    box-shadow:0 3px 0 0 hsl(268, 47%, 21%) ;
+    color:hsl(52, 100%, 62%) ;
+}
+body.theme2 .button{
+    background-color:hsl(0, 5%, 81%) ;
+}
+body.theme3 .button{
+    background-color: hsl(268, 71%, 12%);
+}
+.reset,.delete{
+    background-color:hsl(225, 21%, 49%) ;
+    color:hsl(0, 100%, 100%);
+    box-shadow: 0 3px 0 0 hsl(224, 28%, 35%);
+    font-size: 16px;
+ 
+}
+.equal{
+    background-color:hsl(6, 63%, 50%);
+    box-shadow: 0 3px 0 0 hsl(6, 70%, 34%);
+    color: hsl(0, 100%, 100%);
+}
+body.theme2 .reset , body.theme2 .delete{
+    background-color: hsl(185, 42%, 37%);
+    box-shadow:0 3px 0 0 hsl(185, 58%, 25%) ;
+    color: hsl(0, 100%, 100%);
+}
+body.theme2 .equal{
+    background-color: hsl(25, 98%, 40%);
+    box-shadow: 0 3px 0 0 hsl(25, 99%, 27%);
+    color:hsl(0, 100%, 100%) ;
+}
+body.theme3 .reset ,body.theme3 .delete{
+    background-color:hsl(281, 89%, 26%) ;
+    box-shadow: 0 3px 0 0 hsl(285, 91%, 52%);
+    color:hsl(0, 100%, 100%) ; 
+}
+body.theme3 .equal{
+    background-color:hsl(176, 100%, 44%) ;
+    color:hsl(0, 100%, 100%)  ;
+    box-shadow:0 3px 0 0 hsl(177, 92%, 70%) ;
+}
+.reset,.equal{
+    width:48% !important;
+}
+@media (max-width:600px){
+    .Container{
+        width: 90%;
+    }
+    .button{
+       padding: 15px;
+       gap: 10px;
+    }
+    .display{
+        height: 70px;
+        font-size: 28px;
+    }
+    
+    
+    .button button{
+        height: 55px;
+        width: 22%;
+        font-size: 20px;
+
+    }
+     .reset , .equal{
+        width: 47% !important;
+    }
+
+}
