@@ -33,7 +33,7 @@ results and 'Backspace or Delete' to delete.
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [View Frontendmentor solution](https://www.frontendmentor.io/solutions/responsive-calculator-with-three-themes-and-sound-effects-2UUpjvUd1n)
 - Live Site URL: [View Live Calculator](https://khushiks-webdev.github.io/Frontend-mentor-calculator/)
 
 ## My process
